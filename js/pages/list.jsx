@@ -59,9 +59,8 @@ const CLOSE_MS = 400;
 /** How many levels from the top get the highlighted name and the large video banner. */
 const TOP_COUNT = 3;
 const requirements = [
-    "Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)",
+    "Achieved the record without using hacks (however, FPS bypass is allowed, up to 1000fps)",
     "Achieved the record on the level that is listed on the site - please check the level ID before you submit a record",
-    "Have either source audio or clicks/taps in the video. Edited audio only does not count",
     "The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this",
     "The recording must also show the player hit the endwall, or the completion will be invalidated.",
     "Do not use secret routes or bug routes",
