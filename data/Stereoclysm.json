@@ -16,6 +16,12 @@
             "link": "https://www.youtube.com/watch?v=QFxgJ4_uXyU",
             "percent": 100,
             "hz": 140
+        },
+           {
+            "user": "Butters",
+            "link": "https://www.youtube.com/watch?v=nZPmRUZ_WKo",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
