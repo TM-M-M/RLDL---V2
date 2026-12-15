@@ -6,18 +6,10 @@
   "enjoyment": "",
   "author": "Pitoresbaladis",
   "creators": ["Pitoresbaladis"],
-  "verifier": "sgokazik",
-  "verification": "https://www.youtube.com/watch?v=fhBQk1WRnT8",
+  "verifier": "SAMU",
+  "verification": "https://youtu.be/xwge9roKbmg",
   "percentToQualify": 40,
   "password": "Free To Copy",
-  "records": [
-      {
-      "user": "SAMU",
-      "link": "https://youtu.be/xwge9roKbmg",
-      "percent": 100,
-      "hz": 240
-    }
-
-  ]
+  "records": []
     
 }
