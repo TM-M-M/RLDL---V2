@@ -6,18 +6,10 @@
   "enjoyment": "",
   "author": "Unknown",
   "creators": ["Unknown"],
-  "verifier": "sgokazik",
-  "verification": "https://youtu.be/myH-a-dGDig",
+  "verifier": "SAMU",
+  "verification": "https://youtu.be/Y0zcjE8hszQ?si=KMH1zTznUzBEOJSl",
   "percentToQualify": 35,
   "password": "Free To Copy",
-  "records": [
-       {
-            "user": "SAMU",
-            "link": "https://youtu.be/Y0zcjE8hszQ?si=KMH1zTznUzBEOJSl",
-            "percent": 100,
-            "hz": 240
-        }
-    ]
+  "records": []
+
 }
-
-
