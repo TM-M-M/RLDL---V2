@@ -6,8 +6,8 @@
   "enjoyment": "",
   "author": "ItzVanekGD",
   "creators": ["ItzVanekGD"],
-  "verifier": "sgokazik",
-  "verification": "https://youtu.be/Wpi-pF29Bqg",
+  "verifier": "arandomdude",
+  "verification": "https://www.youtube.com/watch?v=Sn_YWa3alT4",
   "percentToQualify": 60,
   "password": "Free To Copy",
   "records": [
@@ -26,12 +26,6 @@
           {
       "user": "SAMU",
       "link": "https://youtu.be/L8BNlrfW6xE",
-      "percent": 100,
-      "hz": 300
-                },
-          {
-      "user": "arandomdude",
-      "link": "https://www.youtube.com/watch?v=Sn_YWa3alT4",
       "percent": 100,
       "hz": 300
     }
