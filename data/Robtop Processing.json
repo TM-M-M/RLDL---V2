@@ -11,6 +11,12 @@
   "percentToQualify": 54,
   "password": "Free To Copy",
   "records": [  
+    {
+      "user": "SAMU",
+      "link": "https://youtu.be/wVZ8mksLAi8",
+      "percent": 100,
+      "hz": 240
+            }
   ]
 
 }
