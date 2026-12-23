@@ -45,7 +45,15 @@
       "user": "arandomdude",
       "link": "https://www.youtube.com/watch?v=UI-Ttbg5TDE",
       "percent": 100,
-      "hz": 300
+      "hz":100
+      },
+    {
+      "user": "SAMU",
+      "link": "https://youtu.be/BY0JI2UTW_s",
+      "percent": 100,
+      "hz": 240
+    }
+
     }
   ]
 }
