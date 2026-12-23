@@ -29,6 +29,12 @@
             "percent": 100,
             "hz": 60,
             "mobile": true
-        }
-    ]
+        },
+                {
+      "user": "SAMU",
+      "link": "https://youtu.be/-Efflfyvs2Y",
+      "percent": 100,
+      "hz": 240
+    }
+ ]
 }
