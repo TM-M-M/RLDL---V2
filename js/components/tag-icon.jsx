@@ -1,5 +1,13 @@
 import { jsx as _jsx } from "react/jsx-runtime";
-import { Award, Brain, CircleHelp, Clock3, Clock6, Clock9, Crown, Eye, EyeOff, Gem, Hourglass, ImageOff, MousePointer, MousePointerClick, Rabbit, Shuffle, Smile, Star, Tag, ThumbsDown, ThumbsUp, Timer, TriangleAlert, Turtle, Eye, EyeOff, Waves, Copy, Gamepad2, Users, Zap, Sparkles, Activity, GraduationCap, ThumbsDown, ThumbsUp, Star, StarOff, CheckCircle, Shuffle, ArrowLeft, ArrowRight, TrendingUp, } from "lucide-react";
+import {
+  Award, Brain, CircleHelp, Clock3, Clock6, Clock9, Crown,
+  Eye, EyeOff, Gem, Hourglass, ImageOff, MousePointer,
+  MousePointerClick, Rabbit, Shuffle, Smile, Star, Tag,
+  ThumbsDown, ThumbsUp, Timer, TriangleAlert, Turtle,
+  Waves, Copy, Gamepad2, Users, Zap, Sparkles, Activity,
+  GraduationCap, StarOff, CheckCircle, ArrowLeft, ArrowRight,
+  TrendingUp
+} from "lucide-react";
 // The symbol shown in front of each tag; a tag without one here gets the plain tag symbol.
 const tagIcons = {
     "fast paced": Rabbit,
