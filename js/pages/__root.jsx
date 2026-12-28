@@ -42,7 +42,7 @@ export const Route = createRootRouteWithContext()({
                 rel: "stylesheet",
                 href: appCss,
             },
-            { rel: "icon", href: "/favicon.png", type: "image/png" },
+           { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.png`, type: "image/png" }
         ],
         // Applies the saved dark mode before the page paints.
         scripts: [{ children: DARK_MODE_SCRIPT }],
