@@ -42,6 +42,26 @@ export const TAGS = [
     "Award Winning",
     "Featured",
     "Top Level",
+    "Great Visuals",
+    "Bad Visuals",
+    "Wave Carried",
+    "Remake of level",
+    "Custom Gameplay",
+    "Dual",
+    "Flashing Lights",
+    "Good Effects",
+    "Consistent CPS",
+    "Needs Practice",
+    "Not Enjoyable",
+    "Enjoyable",
+    "Great First Level",
+    "Bad First Level",
+    "Consistent Gameplay",
+    "Inconsistent Gameplay",
+    "First Half Heavy",
+    "Second Half Heavy",
+    "Inconsistent CPS"
+
 ];
 // Other spellings that mean a tag from the list above.
 const TAG_ALIASES = { "akward gameplay": "Awkward Gameplay" };
